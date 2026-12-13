@@ -1,0 +1,30 @@
+seed 0  finetune                   avg acc   5.0%  forgetting  86.9%  peak bytes   627,712  within budget True  (2.5s)
+seed 0  ewc                        avg acc   4.6%  forgetting  84.5%  peak bytes 1,883,136  within budget False  (6.1s)
+seed 0  replay                     avg acc   4.9%  forgetting  87.8%  peak bytes   719,902  within budget True  (2.3s)
+seed 0  growth                     avg acc   5.0%  forgetting  86.9%  peak bytes   627,712  within budget True  (2.0s)
+seed 0  lora_router                avg acc  32.7%  forgetting  38.8%  peak bytes   724,992  within budget True  (1.9s)
+seed 0  relativistic               avg acc  36.0%  forgetting  33.4%  peak bytes   724,992  within budget True  (2.5s)
+seed 0  relativistic_trainable_base avg acc  36.4%  forgetting  33.3%  peak bytes   723,456  within budget True  (3.1s)
+seed 1  finetune                   avg acc   4.8%  forgetting  88.0%  peak bytes   627,712  within budget True  (2.0s)
+seed 1  ewc                        avg acc   4.4%  forgetting  85.1%  peak bytes 1,883,136  within budget False  (6.0s)
+seed 1  replay                     avg acc   4.7%  forgetting  88.8%  peak bytes   719,902  within budget True  (2.3s)
+seed 1  growth                     avg acc   4.8%  forgetting  88.0%  peak bytes   627,712  within budget True  (2.0s)
+seed 1  lora_router                avg acc  31.6%  forgetting  40.0%  peak bytes   724,992  within budget True  (1.9s)
+seed 1  relativistic               avg acc  39.6%  forgetting  29.3%  peak bytes   721,920  within budget True  (2.4s)
+seed 1  relativistic_trainable_base avg acc  39.8%  forgetting  29.4%  peak bytes   721,920  within budget True  (3.0s)
+seed 2  finetune                   avg acc   4.4%  forgetting  87.6%  peak bytes   627,712  within budget True  (2.1s)
+seed 2  ewc                        avg acc   3.5%  forgetting  84.8%  peak bytes 1,883,136  within budget False  (6.1s)
+seed 2  replay                     avg acc   4.3%  forgetting  88.4%  peak bytes   719,902  within budget True  (2.3s)
+seed 2  growth                     avg acc   4.4%  forgetting  87.6%  peak bytes   627,712  within budget True  (2.0s)
+seed 2  lora_router                avg acc  31.6%  forgetting  38.8%  peak bytes   724,992  within budget True  (1.9s)
+seed 2  relativistic               avg acc  35.5%  forgetting  33.0%  peak bytes   720,384  within budget True  (2.4s)
+seed 2  relativistic_trainable_base avg acc  33.3%  forgetting  35.5%  peak bytes   724,992  within budget True  (2.9s)
+
+Summary (mean ± std over seeds)
+  finetune                   avg acc   4.7 ±  0.3%   forgetting  87.5 ±  0.5%   peak bytes   627,712 / 725,000
+  ewc                        avg acc   4.2 ±  0.5%   forgetting  84.8 ±  0.2%   peak bytes 1,883,136 / 725,000
+  replay                     avg acc   4.6 ±  0.2%   forgetting  88.3 ±  0.4%   peak bytes   719,902 / 725,000
+  growth                     avg acc   4.7 ±  0.3%   forgetting  87.5 ±  0.5%   peak bytes   627,712 / 725,000
+  lora_router                avg acc  32.0 ±  0.5%   forgetting  39.2 ±  0.6%   peak bytes   724,992 / 725,000
+  relativistic               avg acc  37.0 ±  1.8%   forgetting  31.9 ±  1.8%   peak bytes   724,992 / 725,000
+  relativistic_trainable_base avg acc  36.5 ±  2.7%   forgetting  32.7 ±  2.5%   peak bytes   724,992 / 725,000

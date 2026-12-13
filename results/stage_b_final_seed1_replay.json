@@ -1,0 +1,276 @@
+{
+ "config": {
+  "seq": 256,
+  "batch": 8,
+  "steps": 150,
+  "lr": 0.0003,
+  "shared_rank": 16,
+  "rank": 8,
+  "grow_rank": 8,
+  "lora_scale": 2.0,
+  "lam": 0.18,
+  "eps": 0.1,
+  "ewc_lambda": 5000.0,
+  "ewc_samples": 16,
+  "budget_bytes": 8300200,
+  "stream": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   1,
+   6,
+   3,
+   7,
+   0
+  ],
+  "v_steps": 10,
+  "train_chunks": 1200,
+  "eval_chunks": 32,
+  "proto_chunks": 128,
+  "max_docs": 6000,
+  "ema": 0.9,
+  "grow_at": 1.0,
+  "cap": 0.99
+ },
+ "method": "replay",
+ "seed": 1,
+ "order": [
+  "finance",
+  "news",
+  "legal",
+  "science",
+  "fiction",
+  "math",
+  "medical",
+  "code"
+ ],
+ "stream": [
+  "finance",
+  "news",
+  "legal",
+  "science",
+  "fiction",
+  "math",
+  "news",
+  "medical",
+  "science",
+  "code",
+  "finance"
+ ],
+ "avg_ppl": 16.17008577951138,
+ "ppl_increase": 0.3015275064764352,
+ "base_ppl": {
+  "finance": 16.046750647651383,
+  "news": 38.00721753390157,
+  "legal": 16.644386165321343,
+  "science": 12.55643251363227,
+  "fiction": 40.9282942856368,
+  "math": 7.889073825683934,
+  "medical": 11.892979572487537,
+  "code": 6.6901521271706335
+ },
+ "final_bytes": 8296400,
+ "peak_bytes": 8297672,
+ "budget_bytes": 8300200,
+ "within_budget": true,
+ "peak_gpu_mb": 9426.8,
+ "seconds": 926.1,
+ "ppl_matrix": [
+  {
+   "finance": 11.453966329648868
+  },
+  {
+   "finance": 11.236363944670625,
+   "news": 36.16869238657656
+  },
+  {
+   "finance": 11.347543306411763,
+   "news": 36.19655417765585,
+   "legal": 14.231794871665063
+  },
+  {
+   "finance": 11.648234200594116,
+   "news": 35.84044717432182,
+   "legal": 14.390610830564421,
+   "science": 9.882835836471239
+  },
+  {
+   "finance": 11.459337099393057,
+   "news": 36.22914035394883,
+   "legal": 14.392816267715759,
+   "science": 10.095178886898406,
+   "fiction": 35.09064540361345
+  },
+  {
+   "finance": 11.793750451630805,
+   "news": 36.107288548990496,
+   "legal": 14.471352371839135,
+   "science": 10.242065788563862,
+   "fiction": 36.035215797881094,
+   "math": 4.655712811781354
+  },
+  {
+   "finance": 11.558651989501687,
+   "news": 34.69802934847438,
+   "legal": 14.411265611250636,
+   "science": 10.145029474663756,
+   "fiction": 36.25049256013814,
+   "math": 4.695369721893188
+  },
+  {
+   "finance": 11.603956980827752,
+   "news": 35.1666451368251,
+   "legal": 14.407408455675426,
+   "science": 10.166579325424712,
+   "fiction": 35.985456202090475,
+   "math": 4.66717010206525,
+   "medical": 11.362185252953315
+  },
+  {
+   "finance": 11.649515928346045,
+   "news": 35.33130882703967,
+   "legal": 14.398688787264405,
+   "science": 9.543851305108914,
+   "fiction": 35.855352802688095,
+   "math": 4.63551353343781,
+   "medical": 11.655113856883661
+  },
+  {
+   "finance": 11.554743551860673,
+   "news": 35.44108743173119,
+   "legal": 14.32626453563092,
+   "science": 9.815067828134058,
+   "fiction": 35.558830053234416,
+   "math": 4.6136099671141,
+   "medical": 11.602023980840213,
+   "code": 6.603475298100826
+  },
+  {
+   "finance": 10.837385797683494,
+   "news": 35.729518870021224,
+   "legal": 14.216645853769746,
+   "science": 9.98525130846955,
+   "fiction": 35.59759086232377,
+   "math": 4.596247924575418,
+   "medical": 11.71199731034682,
+   "code": 6.686048308901002
+  }
+ ],
+ "log": [
+  {
+   "domain": "finance",
+   "buffer_chunks": {
+    "finance": 1200
+   }
+  },
+  {
+   "domain": "news",
+   "buffer_chunks": {
+    "finance": 1200,
+    "news": 1200
+   }
+  },
+  {
+   "domain": "legal",
+   "buffer_chunks": {
+    "finance": 1200,
+    "news": 1200,
+    "legal": 1200
+   }
+  },
+  {
+   "domain": "science",
+   "buffer_chunks": {
+    "finance": 983,
+    "news": 1016,
+    "legal": 1050,
+    "science": 914
+   }
+  },
+  {
+   "domain": "fiction",
+   "buffer_chunks": {
+    "finance": 789,
+    "news": 812,
+    "legal": 836,
+    "science": 731,
+    "fiction": 868
+   }
+  },
+  {
+   "domain": "math",
+   "buffer_chunks": {
+    "finance": 661,
+    "news": 677,
+    "legal": 696,
+    "science": 609,
+    "fiction": 723,
+    "math": 1044
+   }
+  },
+  {
+   "domain": "news",
+   "buffer_chunks": {
+    "finance": 661,
+    "news": 675,
+    "legal": 696,
+    "science": 609,
+    "fiction": 723,
+    "math": 1044
+   }
+  },
+  {
+   "domain": "medical",
+   "buffer_chunks": {
+    "finance": 567,
+    "news": 579,
+    "legal": 595,
+    "science": 522,
+    "fiction": 620,
+    "math": 894,
+    "medical": 568
+   }
+  },
+  {
+   "domain": "science",
+   "buffer_chunks": {
+    "finance": 567,
+    "news": 579,
+    "legal": 595,
+    "science": 521,
+    "fiction": 620,
+    "math": 894,
+    "medical": 568
+   }
+  },
+  {
+   "domain": "code",
+   "buffer_chunks": {
+    "finance": 495,
+    "news": 506,
+    "legal": 521,
+    "science": 457,
+    "fiction": 543,
+    "math": 781,
+    "medical": 497,
+    "code": 669
+   }
+  },
+  {
+   "domain": "finance",
+   "buffer_chunks": {
+    "finance": 492,
+    "news": 506,
+    "legal": 521,
+    "science": 457,
+    "fiction": 543,
+    "math": 781,
+    "medical": 497,
+    "code": 669
+   }
+  }
+ ]
+}

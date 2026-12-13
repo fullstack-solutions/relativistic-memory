@@ -1,0 +1,219 @@
+{
+ "config": {
+  "seq": 256,
+  "batch": 8,
+  "steps": 150,
+  "lr": 0.0003,
+  "shared_rank": 16,
+  "rank": 8,
+  "grow_rank": 8,
+  "lora_scale": 2.0,
+  "lam": 0.18,
+  "eps": 0.1,
+  "ewc_lambda": 5000.0,
+  "ewc_samples": 16,
+  "budget_bytes": 8300200,
+  "stream": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   1,
+   6,
+   3,
+   7,
+   0
+  ],
+  "v_steps": 10,
+  "train_chunks": 1200,
+  "eval_chunks": 32,
+  "proto_chunks": 128,
+  "max_docs": 6000,
+  "ema": 0.9,
+  "grow_at": 1.0,
+  "cap": 0.99
+ },
+ "method": "growth",
+ "seed": 2,
+ "order": [
+  "code",
+  "news",
+  "fiction",
+  "legal",
+  "science",
+  "finance",
+  "medical",
+  "math"
+ ],
+ "stream": [
+  "code",
+  "news",
+  "fiction",
+  "legal",
+  "science",
+  "finance",
+  "news",
+  "medical",
+  "legal",
+  "math",
+  "code"
+ ],
+ "avg_ppl": 18.337824174448777,
+ "ppl_increase": 2.450024948491029,
+ "base_ppl": {
+  "code": 6.6901521271706335,
+  "news": 38.00721753390157,
+  "fiction": 40.9282942856368,
+  "legal": 16.644386165321343,
+  "science": 12.55643251363227,
+  "finance": 16.046750647651383,
+  "medical": 11.892979572487537,
+  "math": 7.889073825683934
+ },
+ "final_bytes": 7372800,
+ "peak_bytes": 7372800,
+ "budget_bytes": 8300200,
+ "within_budget": true,
+ "peak_gpu_mb": 5258.8,
+ "seconds": 521.5,
+ "ppl_matrix": [
+  {
+   "code": 6.426983395800922
+  },
+  {
+   "code": 6.689758558540326,
+   "news": 35.05408716379376
+  },
+  {
+   "code": 6.894277906637372,
+   "news": 39.35144428117441,
+   "fiction": 34.7391418941994
+  },
+  {
+   "code": 7.129749532770435,
+   "news": 43.19650234271427,
+   "fiction": 41.77481581140783,
+   "legal": 14.154687930572138
+  },
+  {
+   "code": 7.158715262868872,
+   "news": 42.78703187392442,
+   "fiction": 45.66398823859401,
+   "legal": 17.10196966801669,
+   "science": 9.891952252904204
+  },
+  {
+   "code": 7.590056367044524,
+   "news": 44.948193928296796,
+   "fiction": 50.27225271590657,
+   "legal": 17.649659867019416,
+   "science": 11.897260541042005,
+   "finance": 11.713790839429333
+  },
+  {
+   "code": 6.961530286533066,
+   "news": 34.7664536731736,
+   "fiction": 40.33628993049312,
+   "legal": 16.498666817220013,
+   "science": 11.607789353061658,
+   "finance": 13.818107923057097
+  },
+  {
+   "code": 6.980429210774824,
+   "news": 37.6236258716327,
+   "fiction": 43.20079202618441,
+   "legal": 16.67168783091386,
+   "science": 12.095505198267254,
+   "finance": 14.102080080888221,
+   "medical": 11.185558189882983
+  },
+  {
+   "code": 7.235414821233968,
+   "news": 40.47154256270863,
+   "fiction": 45.224935598409836,
+   "legal": 13.75161996625155,
+   "science": 12.80758562637158,
+   "finance": 14.953696967810036,
+   "medical": 12.615758910706074
+  },
+  {
+   "code": 7.706929740653772,
+   "news": 43.01914022911711,
+   "fiction": 47.538253068628634,
+   "legal": 16.526951903337157,
+   "science": 13.540692622444727,
+   "finance": 16.444150024729392,
+   "medical": 14.035982518791116,
+   "math": 4.626893596019998
+  },
+  {
+   "code": 6.488609111069629,
+   "news": 38.45406333648369,
+   "fiction": 40.881916100625055,
+   "legal": 16.028209852070017,
+   "science": 11.833452955998892,
+   "finance": 15.042658347069352,
+   "medical": 12.55352298720815,
+   "math": 5.420160705065429
+  }
+ ],
+ "log": [
+  {
+   "domain": "code",
+   "grew": false,
+   "total_rank": 16
+  },
+  {
+   "domain": "news",
+   "grew": true,
+   "total_rank": 24
+  },
+  {
+   "domain": "fiction",
+   "grew": true,
+   "total_rank": 32
+  },
+  {
+   "domain": "legal",
+   "grew": false,
+   "total_rank": 32
+  },
+  {
+   "domain": "science",
+   "grew": false,
+   "total_rank": 32
+  },
+  {
+   "domain": "finance",
+   "grew": false,
+   "total_rank": 32
+  },
+  {
+   "domain": "news",
+   "grew": false,
+   "total_rank": 32
+  },
+  {
+   "domain": "medical",
+   "grew": false,
+   "total_rank": 32
+  },
+  {
+   "domain": "legal",
+   "grew": false,
+   "total_rank": 32
+  },
+  {
+   "domain": "math",
+   "grew": false,
+   "total_rank": 32
+  },
+  {
+   "domain": "code",
+   "grew": false,
+   "total_rank": 32
+  }
+ ]
+}

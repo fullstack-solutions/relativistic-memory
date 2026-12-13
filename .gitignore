@@ -1,0 +1,28 @@
+# model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# datasets and downloads
+data/
+*.tar.gz
+*.part
+*.parquet
+
+# caches
+__pycache__/
+*.pyc
+.cache/
+
+# pause/resume state of long runs
+results/.pause_*
+
+# OS
+.DS_Store
+
+# results: keep summaries (*.txt) and per-run JSON files
+!results/
+!results/*.txt
+!results/*.json

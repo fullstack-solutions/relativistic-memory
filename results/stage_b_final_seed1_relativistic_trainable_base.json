@@ -1,0 +1,1013 @@
+{
+ "config": {
+  "seq": 256,
+  "batch": 8,
+  "steps": 150,
+  "lr": 0.0003,
+  "shared_rank": 16,
+  "rank": 8,
+  "grow_rank": 8,
+  "lora_scale": 2.0,
+  "lam": 0.18,
+  "eps": 0.1,
+  "ewc_lambda": 5000.0,
+  "ewc_samples": 16,
+  "budget_bytes": 8300200,
+  "stream": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   1,
+   6,
+   3,
+   7,
+   0
+  ],
+  "v_steps": 10,
+  "train_chunks": 1200,
+  "eval_chunks": 32,
+  "proto_chunks": 128,
+  "max_docs": 6000,
+  "ema": 0.9,
+  "grow_at": 1.0,
+  "cap": 0.99
+ },
+ "method": "relativistic_trainable_base",
+ "seed": 1,
+ "order": [
+  "finance",
+  "news",
+  "legal",
+  "science",
+  "fiction",
+  "math",
+  "medical",
+  "code"
+ ],
+ "stream": [
+  "finance",
+  "news",
+  "legal",
+  "science",
+  "fiction",
+  "math",
+  "news",
+  "medical",
+  "science",
+  "code",
+  "finance"
+ ],
+ "avg_ppl": 17.27148391366507,
+ "ppl_increase": 1.3562123885031667,
+ "base_ppl": {
+  "finance": 16.046750647651383,
+  "news": 38.00721753390157,
+  "legal": 16.644386165321343,
+  "science": 12.55643251363227,
+  "fiction": 40.9282942856368,
+  "math": 7.889073825683934,
+  "medical": 11.892979572487537,
+  "code": 6.6901521271706335
+ },
+ "final_bytes": 8072064,
+ "peak_bytes": 8187264,
+ "budget_bytes": 8300200,
+ "within_budget": true,
+ "peak_gpu_mb": 7370.8,
+ "seconds": 558.6,
+ "ppl_matrix": [
+  {
+   "finance": 11.277916212893697
+  },
+  {
+   "finance": 11.299036831157055,
+   "news": 35.733720907234016
+  },
+  {
+   "finance": 11.346254901781931,
+   "news": 35.647753266411236,
+   "legal": 13.927817864090438
+  },
+  {
+   "finance": 11.427139317205823,
+   "news": 35.58680111583579,
+   "legal": 13.964316384809782,
+   "science": 9.67142545172602
+  },
+  {
+   "finance": 11.504821283728985,
+   "news": 35.63259305795133,
+   "legal": 14.018481523239986,
+   "science": 9.682890574862684,
+   "fiction": 34.94598740574698
+  },
+  {
+   "finance": 11.583629238087882,
+   "news": 35.757061534601014,
+   "legal": 14.068184537229042,
+   "science": 9.720287165390408,
+   "fiction": 34.90827473341585,
+   "math": 4.562485746994647
+  },
+  {
+   "finance": 11.639567841089937,
+   "news": 35.52173005772685,
+   "legal": 17.249623604284704,
+   "science": 9.726095968601706,
+   "fiction": 34.965489193290104,
+   "math": 4.564254278284393
+  },
+  {
+   "finance": 11.640489901005095,
+   "news": 35.47899136978883,
+   "legal": 17.17680988095866,
+   "science": 9.928124539028097,
+   "fiction": 40.82221787964719,
+   "math": 4.567870040020157,
+   "medical": 11.331510474147178
+  },
+  {
+   "finance": 15.47871420327695,
+   "news": 35.18455244533124,
+   "legal": 17.386440111835878,
+   "science": 9.853259447266533,
+   "fiction": 40.71537285020947,
+   "math": 4.574619056477485,
+   "medical": 11.320030512909339
+  },
+  {
+   "finance": 15.687494601999548,
+   "news": 35.205083364946844,
+   "legal": 17.38067981598047,
+   "science": 9.856414414130958,
+   "fiction": 40.44869978250199,
+   "math": 4.586550477144261,
+   "medical": 11.324444168103911,
+   "code": 6.522444745499523
+  },
+  {
+   "finance": 11.225140701328156,
+   "news": 35.63268544633135,
+   "legal": 17.427869874338818,
+   "science": 9.855509063146398,
+   "fiction": 41.444148325894965,
+   "math": 4.5894330781513215,
+   "medical": 11.445320943554863,
+   "code": 6.551763876574676
+  }
+ ],
+ "log": [
+  {
+   "domain": "finance",
+   "c": 0.88163,
+   "fidelity": {
+    "ppl_before_compress": 11.278,
+    "ppl_after_rehydrate": 11.278
+   },
+   "event": "warmup",
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 4609152
+  },
+  {
+   "domain": "news",
+   "decay": [
+    {
+     "block": 0,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.4199,
+   "matched_block": 0,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 35.044,
+    "ppl_after_rehydrate": 35.044
+   },
+   "event": "grew",
+   "v_over_c_first": 1.1783,
+   "v_over_c_max": 1.1799,
+   "gamma_min": 0.1411,
+   "evicted": [],
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 7,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 5416704
+  },
+  {
+   "domain": "legal",
+   "decay": [
+    {
+     "block": 1,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.7056,
+   "matched_block": 0,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 13.928,
+    "ppl_after_rehydrate": 13.928
+   },
+   "event": "grew",
+   "v_over_c_first": 1.1716,
+   "v_over_c_max": 1.1729,
+   "gamma_min": 0.1411,
+   "evicted": [],
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 7,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "legal"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 6224256
+  },
+  {
+   "domain": "science",
+   "decay": [
+    {
+     "block": 1,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 2,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.5049,
+   "matched_block": 0,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 9.671,
+    "ppl_after_rehydrate": 9.671
+   },
+   "event": "grew",
+   "v_over_c_first": 1.1612,
+   "v_over_c_max": 1.1631,
+   "gamma_min": 0.1411,
+   "evicted": [],
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 7,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "legal"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 6916608
+  },
+  {
+   "domain": "fiction",
+   "decay": [
+    {
+     "block": 1,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 2,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 3,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.7918,
+   "matched_block": 1,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 34.61,
+    "ppl_after_rehydrate": 34.61
+   },
+   "event": "grew",
+   "v_over_c_first": 1.139,
+   "v_over_c_max": 1.139,
+   "gamma_min": 0.1411,
+   "evicted": [],
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 5,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "legal"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "fiction"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 7493760
+  },
+  {
+   "domain": "math",
+   "decay": [
+    {
+     "block": 0,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 2,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 3,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 4,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.5306,
+   "matched_block": 0,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 4.562,
+    "ppl_after_rehydrate": 4.562
+   },
+   "event": "grew",
+   "v_over_c_first": 1.1725,
+   "v_over_c_max": 1.1742,
+   "gamma_min": 0.1411,
+   "evicted": [],
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 6,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 5,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "legal"
+     ],
+     "rank": 5,
+     "energy": 0.583
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "fiction"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "math"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 7955712
+  },
+  {
+   "domain": "news",
+   "decay": [
+    {
+     "block": 2,
+     "event": "rank",
+     "from": 5,
+     "to": 4,
+     "energy": 0.4868
+    },
+    {
+     "block": 3,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 4,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 5,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.9021,
+   "matched_block": 1,
+   "returning_domain_in_block": true,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 34.778,
+    "ppl_after_rehydrate": 34.778
+   },
+   "event": "grew",
+   "v_over_c_first": 1.1013,
+   "v_over_c_max": 1.1038,
+   "gamma_min": 0.1411,
+   "evicted": [
+    {
+     "event": "evicted",
+     "labels": [
+      "legal"
+     ],
+     "energy": 0.4868
+    }
+   ],
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 6,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 5,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 5,
+     "energy": 0.583
+    },
+    {
+     "labels": [
+      "fiction"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "math"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 7955712
+  },
+  {
+   "domain": "medical",
+   "decay": [
+    {
+     "block": 2,
+     "event": "rank",
+     "from": 5,
+     "to": 4,
+     "energy": 0.4868
+    },
+    {
+     "block": 3,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 4,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 5,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.6937,
+   "matched_block": 2,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 11.187,
+    "ppl_after_rehydrate": 11.187
+   },
+   "event": "grew",
+   "v_over_c_first": 1.186,
+   "v_over_c_max": 1.186,
+   "gamma_min": 0.1411,
+   "evicted": [
+    {
+     "event": "evicted",
+     "labels": [
+      "fiction"
+     ],
+     "energy": 0.5827
+    }
+   ],
+   "blocks": [
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 5,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 4,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "math"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "medical"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 7840512
+  },
+  {
+   "domain": "science",
+   "decay": [
+    {
+     "block": 0,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 3,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 4,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 5,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.8753,
+   "matched_block": 2,
+   "returning_domain_in_block": true,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 9.583,
+    "ppl_after_rehydrate": 9.583
+   },
+   "event": "grew",
+   "v_over_c_first": 1.0075,
+   "v_over_c_max": 1.009,
+   "gamma_min": 0.1411,
+   "evicted": [
+    {
+     "event": "evicted",
+     "labels": [
+      "finance"
+     ],
+     "energy": 0.5827
+    }
+   ],
+   "blocks": [
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 5,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 4,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "math"
+     ],
+     "rank": 5,
+     "energy": 0.583
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "medical"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 7725312
+  },
+  {
+   "domain": "code",
+   "decay": [
+    {
+     "block": 2,
+     "event": "rank",
+     "from": 5,
+     "to": 4,
+     "energy": 0.4868
+    },
+    {
+     "block": 3,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 4,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 5,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.7,
+   "matched_block": 2,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 6.522,
+    "ppl_after_rehydrate": 6.522
+   },
+   "event": "grew",
+   "v_over_c_first": 1.2059,
+   "v_over_c_max": 1.2059,
+   "gamma_min": 0.1411,
+   "evicted": [],
+   "blocks": [
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 5,
+     "energy": 0.583
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 4,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "math"
+     ],
+     "rank": 4,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 5,
+     "energy": 0.583
+    },
+    {
+     "labels": [
+      "medical"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "code"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 8187264
+  },
+  {
+   "domain": "finance",
+   "decay": [
+    {
+     "block": 0,
+     "event": "rank",
+     "from": 5,
+     "to": 4,
+     "energy": 0.4868
+    },
+    {
+     "block": 3,
+     "event": "rank",
+     "from": 5,
+     "to": 4,
+     "energy": 0.4868
+    },
+    {
+     "block": 4,
+     "event": "rank",
+     "from": 6,
+     "to": 5,
+     "energy": 0.5827
+    },
+    {
+     "block": 5,
+     "event": "rank",
+     "from": 7,
+     "to": 6,
+     "energy": 0.6977
+    },
+    {
+     "block": 6,
+     "event": "rank",
+     "from": 8,
+     "to": 7,
+     "energy": 0.8353
+    }
+   ],
+   "match_score": 0.5636,
+   "matched_block": 1,
+   "returning_domain_in_block": false,
+   "grew_at_step": 1,
+   "fidelity": {
+    "ppl_before_compress": 11.225,
+    "ppl_after_rehydrate": 11.225
+   },
+   "event": "grew",
+   "v_over_c_first": 1.143,
+   "v_over_c_max": 1.1441,
+   "gamma_min": 0.1411,
+   "evicted": [
+    {
+     "event": "evicted",
+     "labels": [
+      "news"
+     ],
+     "energy": 0.4868
+    }
+   ],
+   "blocks": [
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 4,
+     "energy": 1.0
+    },
+    {
+     "labels": [
+      "math"
+     ],
+     "rank": 4,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "news"
+     ],
+     "rank": 4,
+     "energy": 0.487
+    },
+    {
+     "labels": [
+      "medical"
+     ],
+     "rank": 5,
+     "energy": 0.583
+    },
+    {
+     "labels": [
+      "science"
+     ],
+     "rank": 6,
+     "energy": 0.698
+    },
+    {
+     "labels": [
+      "code"
+     ],
+     "rank": 7,
+     "energy": 0.835
+    },
+    {
+     "labels": [
+      "finance"
+     ],
+     "rank": 8,
+     "energy": 1.0
+    }
+   ],
+   "bytes": 8072064
+  }
+ ]
+}

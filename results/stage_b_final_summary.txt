@@ -1,0 +1,9 @@
+
+Summary (mean ± std over seeds; lower is better)
+  finetune                     seeds 3  avg ppl   18.48 ±  0.30   ppl increase  +2.79 ±  0.28   peak bytes   3,686,400 / 8,300,200   GPU 5258.8 MB
+  ewc                          seeds 3  avg ppl   17.47 ±  0.08   ppl increase  +1.46 ±  0.04   peak bytes  11,059,200 / 8,300,200   GPU 5402.8 MB
+  replay                       seeds 3  avg ppl   16.20 ±  0.03   ppl increase  +0.30 ±  0.03   peak bytes   8,297,688 / 8,300,200   GPU 9426.8 MB
+  growth                       seeds 3  avg ppl   18.46 ±  0.34   ppl increase  +2.54 ±  0.30   peak bytes   7,372,800 / 8,300,200   GPU 5258.8 MB
+  lora_router                  seeds 3  avg ppl   17.91 ±  0.05   ppl increase  +1.95 ±  0.02   peak bytes   8,300,160 / 8,300,200   GPU 7370.8 MB
+  relativistic                 seeds 3  avg ppl   17.13 ±  0.23   ppl increase  +1.17 ±  0.21   peak bytes   8,187,264 / 8,300,200   GPU 7362.8 MB
+  relativistic_trainable_base  seeds 3  avg ppl   17.00 ±  0.21   ppl increase  +1.12 ±  0.19   peak bytes   8,187,264 / 8,300,200   GPU 7378.8 MB

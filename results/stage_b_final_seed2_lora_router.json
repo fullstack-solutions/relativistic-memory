@@ -1,0 +1,311 @@
+{
+ "config": {
+  "seq": 256,
+  "batch": 8,
+  "steps": 150,
+  "lr": 0.0003,
+  "shared_rank": 16,
+  "rank": 8,
+  "grow_rank": 8,
+  "lora_scale": 2.0,
+  "lam": 0.18,
+  "eps": 0.1,
+  "ewc_lambda": 5000.0,
+  "ewc_samples": 16,
+  "budget_bytes": 8300200,
+  "stream": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   1,
+   6,
+   3,
+   7,
+   0
+  ],
+  "v_steps": 10,
+  "train_chunks": 1200,
+  "eval_chunks": 32,
+  "proto_chunks": 128,
+  "max_docs": 6000,
+  "ema": 0.9,
+  "grow_at": 1.0,
+  "cap": 0.99
+ },
+ "method": "lora_router",
+ "seed": 2,
+ "order": [
+  "code",
+  "news",
+  "fiction",
+  "legal",
+  "science",
+  "finance",
+  "medical",
+  "math"
+ ],
+ "stream": [
+  "code",
+  "news",
+  "fiction",
+  "legal",
+  "science",
+  "finance",
+  "news",
+  "medical",
+  "legal",
+  "math",
+  "code"
+ ],
+ "avg_ppl": 17.9583869616033,
+ "ppl_increase": 1.9849945390561419,
+ "base_ppl": {
+  "code": 6.6901521271706335,
+  "news": 38.00721753390157,
+  "fiction": 40.9282942856368,
+  "legal": 16.644386165321343,
+  "science": 12.55643251363227,
+  "finance": 16.046750647651383,
+  "medical": 11.892979572487537,
+  "math": 7.889073825683934
+ },
+ "final_bytes": 8300160,
+ "peak_bytes": 8300160,
+ "budget_bytes": 8300200,
+ "within_budget": true,
+ "peak_gpu_mb": 6338.8,
+ "seconds": 523.1,
+ "ppl_matrix": [
+  {
+   "code": 6.447287508746237
+  },
+  {
+   "code": 6.447287508746237,
+   "news": 35.000760659042186
+  },
+  {
+   "code": 6.447287508746237,
+   "news": 35.000760659042186,
+   "fiction": 35.14115799691743
+  },
+  {
+   "code": 6.447287508746237,
+   "news": 35.11730416041805,
+   "fiction": 35.14115799691743,
+   "legal": 14.019007104490914
+  },
+  {
+   "code": 6.447287508746237,
+   "news": 35.11730416041805,
+   "fiction": 35.14115799691743,
+   "legal": 14.019007104490914,
+   "science": 9.749763982122564
+  },
+  {
+   "code": 7.144788138020512,
+   "news": 35.78978429363755,
+   "fiction": 35.14115799691743,
+   "legal": 14.019007104490914,
+   "science": 9.749763982122564,
+   "finance": 11.707372683008204
+  },
+  {
+   "code": 7.144788138020512,
+   "news": 35.8724561823195,
+   "fiction": 35.139681875316185,
+   "legal": 14.019007104490914,
+   "science": 9.749763982122564,
+   "finance": 11.707372683008204
+  },
+  {
+   "code": 7.069599787439242,
+   "news": 35.8724561823195,
+   "fiction": 41.620928288391674,
+   "legal": 14.019007104490914,
+   "science": 9.999773452141426,
+   "finance": 11.707372683008204,
+   "medical": 11.244852748831264
+  },
+  {
+   "code": 7.069599787439242,
+   "news": 35.8724561823195,
+   "fiction": 41.620928288391674,
+   "legal": 13.944874859748872,
+   "science": 9.999773452141426,
+   "finance": 11.707372683008204,
+   "medical": 11.244852748831264
+  },
+  {
+   "code": 7.275922379943832,
+   "news": 35.8724561823195,
+   "fiction": 41.620928288391674,
+   "legal": 13.944874859748872,
+   "science": 13.71493610547794,
+   "finance": 11.707372683008204,
+   "medical": 11.362094418633397,
+   "math": 4.570106710322065
+  },
+  {
+   "code": 6.429725861985922,
+   "news": 35.19064260868516,
+   "fiction": 41.620928288391674,
+   "legal": 13.944874859748872,
+   "science": 13.740372577439045,
+   "finance": 16.89526920182153,
+   "medical": 11.275175584432128,
+   "math": 4.570106710322065
+  }
+ ],
+ "log": [
+  {
+   "domain": "code",
+   "blocks": 1,
+   "fidelity": {
+    "ppl_before_compress": 6.447,
+    "ppl_after_rehydrate": 6.447
+   },
+   "events": []
+  },
+  {
+   "domain": "news",
+   "blocks": 2,
+   "fidelity": {
+    "ppl_before_compress": 35.001,
+    "ppl_after_rehydrate": 35.001
+   },
+   "events": []
+  },
+  {
+   "domain": "fiction",
+   "blocks": 3,
+   "fidelity": {
+    "ppl_before_compress": 34.717,
+    "ppl_after_rehydrate": 34.717
+   },
+   "events": []
+  },
+  {
+   "domain": "legal",
+   "blocks": 4,
+   "fidelity": {
+    "ppl_before_compress": 14.019,
+    "ppl_after_rehydrate": 14.019
+   },
+   "events": []
+  },
+  {
+   "domain": "science",
+   "blocks": 5,
+   "fidelity": {
+    "ppl_before_compress": 9.75,
+    "ppl_after_rehydrate": 9.75
+   },
+   "events": []
+  },
+  {
+   "domain": "finance",
+   "blocks": 5,
+   "fidelity": {
+    "ppl_before_compress": 11.707,
+    "ppl_after_rehydrate": 11.707
+   },
+   "events": [
+    {
+     "event": "evicted",
+     "labels": [
+      "code"
+     ],
+     "energy": 1.0
+    }
+   ]
+  },
+  {
+   "domain": "news",
+   "blocks": 5,
+   "fidelity": {
+    "ppl_before_compress": 35.067,
+    "ppl_after_rehydrate": 35.067
+   },
+   "events": [
+    {
+     "event": "evicted",
+     "labels": [
+      "news"
+     ],
+     "energy": 1.0
+    }
+   ]
+  },
+  {
+   "domain": "medical",
+   "blocks": 5,
+   "fidelity": {
+    "ppl_before_compress": 11.159,
+    "ppl_after_rehydrate": 11.159
+   },
+   "events": [
+    {
+     "event": "evicted",
+     "labels": [
+      "fiction"
+     ],
+     "energy": 1.0
+    }
+   ]
+  },
+  {
+   "domain": "legal",
+   "blocks": 5,
+   "fidelity": {
+    "ppl_before_compress": 13.945,
+    "ppl_after_rehydrate": 13.945
+   },
+   "events": [
+    {
+     "event": "evicted",
+     "labels": [
+      "legal"
+     ],
+     "energy": 1.0
+    }
+   ]
+  },
+  {
+   "domain": "math",
+   "blocks": 5,
+   "fidelity": {
+    "ppl_before_compress": 4.57,
+    "ppl_after_rehydrate": 4.57
+   },
+   "events": [
+    {
+     "event": "evicted",
+     "labels": [
+      "science"
+     ],
+     "energy": 1.0
+    }
+   ]
+  },
+  {
+   "domain": "code",
+   "blocks": 5,
+   "fidelity": {
+    "ppl_before_compress": 6.43,
+    "ppl_after_rehydrate": 6.43
+   },
+   "events": [
+    {
+     "event": "evicted",
+     "labels": [
+      "finance"
+     ],
+     "energy": 1.0
+    }
+   ]
+  }
+ ]
+}
