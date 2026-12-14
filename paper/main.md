@@ -1,6 +1,8 @@
 # Relativistic Memory: Energy-Based Low-Rank Storage with Time Dilation for Continual Learning under a Fixed Memory Cap
 
-**Ibraheem Azeem**
+**Ibraheem Azeem**  
+Oslo, Norway  
+ibrahim.malik4u@gmail.com
 
 ## Abstract
 
@@ -193,7 +195,9 @@ In Stage B, relativistic memory adds two extra forward passes per training step 
 
 Relativistic memory treats past knowledge as compressible energy governed by a surprise-versus-limit rule, time-dilated updates and exponential decay, all within a hard byte cap. On two benchmarks with returning tasks and a binding cap, it outperforms a matched LoRA-plus-router baseline on every seed, and the other rehearsal-free baselines on average, while storing no raw data. Replay remains stronger when the cap admits enough raw data. Future work should ablate decay against eviction, calibrate $c$ on held-out data, and test larger models and longer streams.
 
-**Reproducibility.** Code, per-seed result logs, figure scripts and exact commands are in the accompanying repository. Stage A reruns in about one minute after feature extraction, and Stage B in about 3.5 hours on one Apple-silicon machine.
+**Reproducibility.** Code, per-seed result logs, figure scripts and exact commands are available at https://github.com/fullstack-solutions/relativistic-memory. Stage A reruns in about one minute after feature extraction, and Stage B in about 3.5 hours on one Apple-silicon machine.
+
+**Acknowledgments.** LLMs assisted with implementation and prose editing. All ideas, experimental designs and verification are the author's own.
 
 ## References
 
