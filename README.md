@@ -56,6 +56,11 @@ What the results show:
   rules), on every seed in both stages.
 - Replay is best in Stage B. Under the byte cap it can store about 4.6 MB of raw text to rehearse, but only
   31 images in Stage A.
+- Unlike replay, which in Stage B stores about 4.6 MB of raw text and peaks at 9,427 MB of GPU memory,
+  the relativistic model keeps no raw data (only low-rank blocks and one mean-feature signature per class
+  or domain) and peaks at 6,315–7,363 MB across seeds. This matters where past data cannot be stored
+  (privacy or retention limits) or is high-dimensional: under the same byte cap, replay fits only 31 images
+  in Stage A.
 - EWC needs 3× the base size (weights + Fisher + anchor), so it does not fit either cap. Its numbers are not
   a fair comparison.
 - Growth cannot add any units under the Stage A cap, so there it equals fine-tune.
