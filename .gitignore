@@ -26,3 +26,6 @@ results/.pause_*
 !results/
 !results/*.txt
 !results/*.json
+
+# local-only blind TMLR submission
+paper/tmlr/
