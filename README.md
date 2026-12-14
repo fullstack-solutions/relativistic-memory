@@ -1,5 +1,7 @@
 # Relativistic memory (E = mc²) for continual learning
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25192467.svg)](https://doi.org/10.5281/zenodo.25192467) · [Paper (PDF)](paper/main.pdf)
+
 A continual-learning method where old knowledge is not overwritten but stored as compact "energy":
 
 - **Mass (m)**: the model's active weights.
@@ -218,3 +220,17 @@ Each of these was measured before it was adopted:
 - Byte accounting: the trainable base and active weights count as float32, stored blocks as float16.
   The replay buffer counts raw data: 3,073 bytes per CIFAR image, and the UTF-8 bytes of each text chunk.
 - Class order (Stage A) and domain order (Stage B) are shuffled per seed.
+
+## Citation
+
+```bibtex
+@misc{azeem2026relativistic,
+  author    = {Azeem, Ibraheem},
+  title     = {Relativistic Memory: Energy-Based Low-Rank Storage with Time Dilation for Continual Learning under a Fixed Memory Cap},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25192467},
+  url       = {https://doi.org/10.5281/zenodo.25192467},
+  howpublished = {\url{https://github.com/fullstack-solutions/relativistic-memory}}
+}
+```
