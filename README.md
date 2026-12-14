@@ -1,4 +1,4 @@
-# Relativistic memory (E = mc²) for continual learning
+# Relativistic Memory: Energy-Based Low-Rank Storage with Time Dilation for Continual Learning under a Fixed Memory Cap
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25192467.svg)](https://doi.org/10.5281/zenodo.25192467) · [Paper (PDF)](paper/main.pdf)
 
